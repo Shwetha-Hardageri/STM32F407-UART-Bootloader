@@ -26,7 +26,7 @@ bridge between the PC and the STM32 UART.
 
 https://github.com/user-attachments/assets/373d3cfe-9faf-462d-a3af-0c29367c4494
 
- bootloader mode, a UART update, and the new firmware running.
+*Demo video: bootloader mode, a UART update, and the new firmware running.*
 
 ## Results
 
